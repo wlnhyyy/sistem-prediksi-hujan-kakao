@@ -1,0 +1,6 @@
+DATASET CUACA KABUPATEN KOLAKA
+Periode data: 1 Januari 2023 – 31 Desember 2025.
+Jumlah data: 1.096 baris data asli.
+Sumber data: https://open-meteo.com/
+Keterangan:
+Dataset digunakan untuk penelitian sistem prediksi hujan untuk jadwal jemur kakao di Kabupaten Kolaka.
